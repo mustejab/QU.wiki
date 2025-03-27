@@ -1,6 +1,6 @@
 📜 Quran Unlocked – Privacy Policy
 
-Effective Date: [Insert Date]
+Effective Date: 23/03/25
 
 Quran Unlocked (“we”, “our”, or “us”) is committed to protecting your privacy. This Privacy Policy explains how your personal information is collected, used, and disclosed when you use our mobile application “Quran Unlocked”.
 
